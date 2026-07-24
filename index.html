@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#ffd9e8" name="theme-color"/>
+<meta content="Trang web đáng yêu để Em Bé chọn món ăn, nước uống và tạo phiếu hẹn." name="description"/>
+<title>Hôm nay Em Bé ăn gì? 💗</title>
+<link href="style.css" rel="stylesheet"/>
+<link as="image" href="images/white-dress-front.webp" rel="preload"/></head>
+<body>
+<div aria-hidden="true" class="ambient-bubbles"></div>
+<div aria-hidden="true" class="ambient-hearts"></div>
+<header class="hero">
+<nav class="nav shell">
+<a aria-label="Về đầu trang" class="brand" href="#top">
+<span class="brand-bear">🧸</span>
+<span>Hẹn hò cùng Em Bé</span>
+</a>
+<div class="nav-pill">Yêu Soo 💗</div>
+</nav>
+<div class="hero-content shell" id="top">
+<div class="hero-copy">
+<span class="eyebrow">Một chiếc web nhỏ dành riêng cho người đẹp ✨</span>
+<h1>Hôm nay <span>Em Bé</span><br/>muốn ăn gì nè?</h1>
+<p>Chọn món ngon, thức uống yêu thích và giờ hẹn. Cuối cùng sẽ có một chiếc phiếu hẹn thật xinh để lưu lại và gửi cho thằng Hạo.</p>
+<a class="primary-link" href="#chon-mon">Bắt đầu chọn món <span>→</span></a>
+</div>
+<div aria-label="Bộ ảnh của người đẹp" class="hero-gallery">
+<span aria-hidden="true" class="photo-sparkle photo-sparkle-one">✨</span>
+<span aria-hidden="true" class="photo-sparkle photo-sparkle-two">💗</span>
+<figure class="hero-photo hero-photo-main">
+<img alt="Người đẹp mặc đầm trắng ngồi bên khung cửa" decoding="async" fetchpriority="high" height="1536" loading="eager" src="images/white-dress-front.webp" width="1126"/>
+<figcaption>Đệ nhất mỹ nhân 🌷</figcaption>
+</figure>
+<figure class="hero-photo hero-photo-side">
+<img alt="Người đẹp mặc đầm trắng ngồi trên ghế sofa" decoding="async" height="1536" loading="eager" src="images/white-dress-back.webp" width="1107"/>
+<figcaption>Madam Diễm Chan 💌</figcaption>
+</figure>
+<div aria-hidden="true" class="hero-gallery-sticker">🧸</div>
+</div>
+</div>
+<div aria-hidden="true" class="wave"></div>
+</header>
+<main>
+<form id="dateForm" novalidate="">
+<section class="section shell" id="chon-mon">
+<div class="section-heading">
+<span class="step-badge">Phần 01</span>
+<h2>Hôm nay Em Bé ăn gì?</h2>
+<p>Chọn một hoặc nhiều món đều được nha. Món Em Bé thích là món ngon nhất!</p>
+</div>
+<div class="panel food-panel">
+<div class="panel-title">
+<div>
+<span class="mini-label">Món chính</span>
+<h3>Em Bé chọn món nè 🍽️</h3>
+</div>
+<span class="selection-count"><b id="foodCount">0</b> món đã chọn</span>
+</div>
+<div aria-label="Danh sách món ăn" class="choice-grid" id="foodChoices">
+<label class="choice-card">
+<input data-emoji="🍗" name="food" type="checkbox" value="Gà rán"/>
+<span class="choice-icon">🍗</span>
+<span class="choice-name">Gà rán</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card">
+<input data-emoji="🍜" name="food" type="checkbox" value="Phở"/>
+<span class="choice-icon">🍜</span>
+<span class="choice-name">Phở</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card">
+<input data-emoji="🥢" name="food" type="checkbox" value="Món bún"/>
+<span class="choice-icon">🥢</span>
+<span class="choice-name">Món bún</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card">
+<input data-emoji="🍲" name="food" type="checkbox" value="Lẩu Thái"/>
+<span class="choice-icon">🍲</span>
+<span class="choice-name">Lẩu Thái</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card">
+<input data-emoji="🌶️" name="food" type="checkbox" value="Lẩu Toppoki"/>
+<span class="choice-icon">🌶️</span>
+<span class="choice-name">Lẩu Toppoki</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card">
+<input data-emoji="🥩" name="food" type="checkbox" value="Quán nướng"/>
+<span class="choice-icon">🥩</span>
+<span class="choice-name">Quán nướng</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card">
+<input data-emoji="🔥" name="food" type="checkbox" value="Mì cay"/>
+<span class="choice-icon">🔥</span>
+<span class="choice-name">Mì cay</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card">
+<input data-emoji="🍽️" name="food" type="checkbox" value="Steak"/>
+<span class="choice-icon">🍽️</span>
+<span class="choice-name">Steak</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card">
+<input data-emoji="🍕" name="food" type="checkbox" value="Pizza"/>
+<span class="choice-icon">🍕</span>
+<span class="choice-name">Pizza</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card">
+<input data-emoji="🍣" name="food" type="checkbox" value="Sushi"/>
+<span class="choice-icon">🍣</span>
+<span class="choice-name">Sushi</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card">
+<input data-emoji="🍛" name="food" type="checkbox" value="Cơm tấm"/>
+<span class="choice-icon">🍛</span>
+<span class="choice-name">Cơm tấm</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card">
+<input data-emoji="🍟" name="food" type="checkbox" value="Đồ ăn vặt"/>
+<span class="choice-icon">🍟</span>
+<span class="choice-name">Đồ ăn vặt</span>
+<span class="choice-check">✓</span>
+</label>
+</div>
+<div class="custom-field">
+<label for="otherFood">Em Bé có ý kiến khác không?</label>
+<div class="input-with-icon">
+<span>✍️</span>
+<input id="otherFood" maxlength="80" placeholder="Nhập món Em Bé đang thèm..." type="text"/>
+</div>
+</div>
+</div>
+<div aria-hidden="true" class="connector"><span>💗</span></div>
+<div class="panel drink-panel">
+<div class="panel-title">
+<div>
+<span class="mini-label blue">Nước uống</span>
+<h3>Uống gì cho vui nè 🥤</h3>
+</div>
+<span class="selection-count blue-count"><b id="drinkCount">0</b> món đã chọn</span>
+</div>
+<div aria-label="Danh sách nước uống" class="choice-grid drinks" id="drinkChoices">
+<label class="choice-card blue-card">
+<input data-emoji="🧋" name="drink" type="checkbox" value="Trà sữa"/>
+<span class="choice-icon">🧋</span>
+<span class="choice-name">Trà sữa</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card blue-card">
+<input data-emoji="🍹" name="drink" type="checkbox" value="Hồng trà Ngô Gia"/>
+<span class="choice-icon">🍹</span>
+<span class="choice-name">Hồng trà Ngô Gia</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card blue-card">
+<input data-emoji="🍫" name="drink" type="checkbox" value="Milo dầm"/>
+<span class="choice-icon">🍫</span>
+<span class="choice-name">Milo dầm</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card blue-card">
+<input data-emoji="💧" name="drink" type="checkbox" value="Nước lọc"/>
+<span class="choice-icon">💧</span>
+<span class="choice-name">Nước lọc</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card blue-card">
+<input data-emoji="🍑" name="drink" type="checkbox" value="Trà đào"/>
+<span class="choice-icon">🍑</span>
+<span class="choice-name">Trà đào</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card blue-card">
+<input data-emoji="🍵" name="drink" type="checkbox" value="Trà sữa Thái xanh"/>
+<span class="choice-icon">🍵</span>
+<span class="choice-name">Trà sữa Thái xanh</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card blue-card">
+<input data-emoji="☕" name="drink" type="checkbox" value="Cà phê"/>
+<span class="choice-icon">☕</span>
+<span class="choice-name">Cà phê</span>
+<span class="choice-check">✓</span>
+</label>
+<label class="choice-card blue-card">
+<input data-emoji="🍊" name="drink" type="checkbox" value="Nước ép"/>
+<span class="choice-icon">🍊</span>
+<span class="choice-name">Nước ép</span>
+<span class="choice-check">✓</span>
+</label>
+</div>
+<div class="custom-field blue-field">
+<label for="otherDrink">Thức uống bí mật của Em Bé</label>
+<div class="input-with-icon">
+<span>✨</span>
+<input id="otherDrink" maxlength="80" placeholder="Nhập món nước Em Bé muốn..." type="text"/>
+</div>
+</div>
+</div>
+</section>
+<section class="section schedule-section" id="chon-gio">
+<div class="shell">
+<div class="section-heading">
+<span class="step-badge blue-step">Phần 02</span>
+<h2>Người đẹp muốn đi mấy giờ ạ?</h2>
+<p>Chọn ngày lành tháng tốt để mình cùng nhau đi ăn thật vui nhé.</p>
+</div>
+<div class="schedule-card">
+<div aria-hidden="true" class="calendar-art">
+<span class="calendar-flower">🌸</span>
+<div class="calendar-page">
+<div class="calendar-top"></div>
+<div class="calendar-rings"><i></i><i></i></div>
+<span>DATE</span>
+<strong>💗</strong>
+</div>
+<span class="calendar-bear">🧸</span>
+</div>
+<div class="schedule-fields">
+<div class="field-row">
+<div class="form-group">
+<label for="dateInput">Ngày đi ăn</label>
+<input id="dateInput" name="date" required="" type="date"/>
+</div>
+<div class="form-group">
+<label for="timeInput">Giờ gặp nhau</label>
+<input id="timeInput" name="time" required="" type="time"/>
+</div>
+</div>
+<div class="form-group">
+<label>Khung giờ phù hợp</label>
+<div aria-label="Chọn khung giờ" class="time-chips" role="radiogroup">
+<label class="time-chip">
+<input name="timeSlot" type="radio" value="Buổi sáng"/>
+<span>🌤️ Buổi sáng</span>
+</label>
+<label class="time-chip">
+<input name="timeSlot" type="radio" value="Buổi trưa"/>
+<span>☀️ Buổi trưa</span>
+</label>
+<label class="time-chip">
+<input name="timeSlot" type="radio" value="Buổi chiều"/>
+<span>🌷 Buổi chiều</span>
+</label>
+<label class="time-chip">
+<input checked="" name="timeSlot" type="radio" value="Buổi tối"/>
+<span>🌙 Buổi tối</span>
+</label>
+</div>
+</div>
+<div class="field-row">
+<div class="form-group">
+<label for="babyName">Nay người đẹp muốn tên gì nè?</label>
+<input id="babyName" maxlength="40" placeholder="Ví dụ: Soo đít bự" type="text"/>
+</div>
+<div class="form-group">
+<label for="receiverName">Gửi đến</label>
+<input id="receiverName" maxlength="40" placeholder="Ví dụ: Hạo đẹp traiii" type="text"/>
+</div>
+</div>
+<div class="form-group">
+<label for="noteInput">Lời nhắn đáng yêu</label>
+<textarea id="noteInput" maxlength="160" placeholder="Ví dụ: Nhớ đến đúng giờ và mang theo thật nhiều yêu thương nha! 💕" rows="3"></textarea>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section ticket-section" id="phieu-hen">
+<div class="shell">
+<div class="section-heading">
+<span class="step-badge">Phần 03</span>
+<h2>Phiếu hẹn của Em Bé đây ạ</h2>
+<p>Bấm nút bên dưới để tạo chiếc vé xinh xắn rồi lưu hoặc gửi cho người ấy nhé.</p>
+</div>
+<div class="ticket-layout">
+<div class="ticket-actions-panel">
+<div class="action-illustration">
+<div class="gift-box">🎁</div>
+<span class="sparkle s1">✨</span>
+<span class="sparkle s2">💗</span>
+<span class="sparkle s3">🌸</span>
+</div>
+<h3>Sẵn sàng tạo phiếu hẹn chưa?</h3>
+<p>Kiểm tra lại lựa chọn của Em Bé rồi bấm tạo phiếu nha.</p>
+<button class="generate-btn" id="generateBtn" type="submit">
+<span>💌</span> Tạo phiếu hẹn
+              </button>
+<p aria-live="polite" class="form-message" id="formMessage" role="alert"></p>
+</div>
+<div class="ticket-preview-wrap" id="ticketPreviewWrap">
+<div class="empty-ticket" id="emptyTicket">
+<div class="empty-icon">🎟️</div>
+<strong>Chiếc vé đang chờ Em Bé</strong>
+<span>Phiếu hẹn sẽ xuất hiện ở đây sau khi hoàn thành lựa chọn.</span>
+</div>
+<div class="generated-ticket" hidden="" id="generatedTicket">
+<canvas aria-label="Phiếu hẹn đã tạo" height="1500" id="ticketCanvas" width="1200"></canvas>
+<div class="ticket-buttons">
+<button class="secondary-btn" id="downloadBtn" type="button">⬇️ Lưu phiếu</button>
+<button class="secondary-btn share-btn" id="shareBtn" type="button">💌 Gửi người ấy</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</form><section aria-labelledby="memoryTitle" class="memory-section">
+<div class="shell memory-shell">
+<div class="memory-copy">
+<span class="step-badge">Một chút kỷ niệm</span>
+<h2 id="memoryTitle">Cuối cùng vẫn là mình bên nhau 💗</h2>
+<p>Món ăn có thể đổi, giờ hẹn có thể dời, nhưng người đi cùng thì vẫn luôn là người đặc biệt nhất.</p>
+</div>
+<div class="memory-gallery">
+<figure class="memory-photo memory-photo-main">
+<img alt="Cặp đôi đứng cạnh nhau và mỉm cười" decoding="async" height="1536" loading="lazy" src="images/couple-together.webp" width="1024"/>
+<figcaption>Dạ hình này em bé thích ✨</figcaption>
+</figure>
+<figure class="memory-photo memory-photo-close">
+<img alt="Cặp đôi chụp ảnh gần nhau" decoding="async" height="1536" loading="lazy" src="images/couple-close.webp" width="1024"/>
+<figcaption>Đi ăn thoiiii 💕</figcaption>
+</figure>
+<span aria-hidden="true" class="memory-heart heart-one">💗</span>
+<span aria-hidden="true" class="memory-heart heart-two">🌸</span>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="shell footer-inner">
+<span>Made by Hạo đần 💗</span>
+<span>Chúc em có một buổi hẹn thật vui cùng anh!</span>
+</div>
+</footer>
+<div aria-hidden="true" class="celebration-layer" id="celebrationLayer"></div>
+<div aria-live="polite" class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
